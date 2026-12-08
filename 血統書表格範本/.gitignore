@@ -1,2 +1,3 @@
-血統書表格範本/out/**/pedigree.png
-*.DS_Store
+*.png
+out/**/pedigree.png
+.DS_Store
