@@ -1,0 +1,135 @@
+{
+ "self": {
+  "ring": "",
+  "name": "",
+  "sex": "",
+  "color": "",
+  "eye": "",
+  "bloodline": "",
+  "born": "",
+  "breeder": "",
+  "phone": ""
+ },
+ "ancestors": {
+  "F": {
+   "ring": "",
+   "name": ""
+  },
+  "FF": {
+   "ring": "",
+   "name": ""
+  },
+  "FM": {
+   "ring": "",
+   "name": ""
+  },
+  "FFF": {
+   "ring": "",
+   "name": ""
+  },
+  "FFM": {
+   "ring": "",
+   "name": ""
+  },
+  "FMF": {
+   "ring": "",
+   "name": ""
+  },
+  "FMM": {
+   "ring": "",
+   "name": ""
+  },
+  "FFFF": {
+   "ring": "",
+   "name": ""
+  },
+  "FFFM": {
+   "ring": "",
+   "name": ""
+  },
+  "FFMF": {
+   "ring": "",
+   "name": ""
+  },
+  "FFMM": {
+   "ring": "",
+   "name": ""
+  },
+  "FMFF": {
+   "ring": "",
+   "name": ""
+  },
+  "FMFM": {
+   "ring": "",
+   "name": ""
+  },
+  "FMMF": {
+   "ring": "",
+   "name": ""
+  },
+  "FMMM": {
+   "ring": "",
+   "name": ""
+  },
+  "M": {
+   "ring": "",
+   "name": ""
+  },
+  "MF": {
+   "ring": "",
+   "name": ""
+  },
+  "MM": {
+   "ring": "",
+   "name": ""
+  },
+  "MFF": {
+   "ring": "",
+   "name": ""
+  },
+  "MFM": {
+   "ring": "",
+   "name": ""
+  },
+  "MMF": {
+   "ring": "",
+   "name": ""
+  },
+  "MMM": {
+   "ring": "",
+   "name": ""
+  },
+  "MFFF": {
+   "ring": "",
+   "name": ""
+  },
+  "MFFM": {
+   "ring": "",
+   "name": ""
+  },
+  "MFMF": {
+   "ring": "",
+   "name": ""
+  },
+  "MFMM": {
+   "ring": "",
+   "name": ""
+  },
+  "MMFF": {
+   "ring": "",
+   "name": ""
+  },
+  "MMFM": {
+   "ring": "",
+   "name": ""
+  },
+  "MMMF": {
+   "ring": "",
+   "name": ""
+  },
+  "MMMM": {
+   "ring": "",
+   "name": ""
+  }
+ }
+}
